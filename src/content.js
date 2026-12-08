@@ -2,6 +2,10 @@
 // Copy follows the design system's content rules: first person, outcome before stack,
 // sentence case, no invented metrics.
 
+import dpmCard from './assets/work/dpm-16x10.webp'
+import dpmShot from './assets/work/dpm-16x9.webp'
+import nexifiedCard from './assets/work/nexified-16x10.webp'
+
 const base = import.meta.env.BASE_URL // "/phiweCodePortfolio/" in production
 
 export const routes = {
@@ -61,6 +65,8 @@ export const home = {
         'Tutoring platform for Grade 9–12 learners and their parents: applications, enrolment, scheduling and billing in one place.',
       tags: ['Django', 'Wagtail', 'Next.js', 'PostgreSQL', 'Celery'],
       href: routes.caseStudy,
+      image: dpmCard,
+      imageAlt: 'DPM Academy home page: "Expert tutoring that moves with you."',
     },
     more: [
       {
@@ -70,6 +76,8 @@ export const home = {
         summary:
           'Website for my software company, with a contact-to-CRM pipeline that never loses a lead and no cookies or trackers.',
         tags: ['Next.js', 'Wagtail', 'GitLab CI/CD'],
+        image: nexifiedCard,
+        imageAlt: 'Nexified Solutions home page: "Turn your business goal into a working system."',
       },
     ],
   },
@@ -133,9 +141,8 @@ export const caseStudy = {
     { k: 'Runs on', v: 'Docker Compose, Celery, Cloudflare Tunnel' },
     { k: 'Status', v: 'In use; redesign under way' },
   ],
-  // Set to an imported image or a /public path to replace the placeholder frame.
-  screenshot: null,
-  screenshotAlt: 'DPM Academy application and enrolment flow',
+  screenshot: dpmShot,
+  screenshotAlt: 'The DPM Academy home page, built on the Next.js and Wagtail platform',
   overview: [
     'DPM Academy runs the whole journey for a Grade 9–12 learner: applying, enrolling, seeing a weekly schedule, writing assessments and paying for tuition. Parents and guardians are part of the flow from the first form, because most learners are minors.',
     "I've worked across every layer — the Next.js App Router front end, the Django and Wagtail back end, authentication, billing and the infrastructure it runs on — and that foundation is still the one in use.",
