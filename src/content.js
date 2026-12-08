@@ -71,13 +71,6 @@ export const home = {
           'Website for my software company, with a contact-to-CRM pipeline that never loses a lead and no cookies or trackers.',
         tags: ['Next.js', 'Wagtail', 'GitLab CI/CD'],
       },
-      {
-        tone: 'coral',
-        title: 'AgriScope',
-        role: 'Internship',
-        summary: 'An AI platform for agricultural data intelligence, which I work on as an intern.',
-        tags: ['Data', 'AI'],
-      },
     ],
   },
   about: [

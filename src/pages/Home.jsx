@@ -69,11 +69,16 @@ export default function Home() {
           lead="What each one does for the people who use it, what I did on it, and how it was put together."
         />
         <ProjectCard featured {...featured} />
-        <div className="project-grid">
-          {more.map((p) => (
-            <ProjectCard key={p.title} {...p} />
-          ))}
-        </div>
+        {/* A lone card uses the side-by-side layout rather than stretching a 16:10 cover across the page. */}
+        {more.length === 1 ? (
+          <ProjectCard featured {...more[0]} />
+        ) : (
+          <div className="project-grid">
+            {more.map((p) => (
+              <ProjectCard key={p.title} {...p} />
+            ))}
+          </div>
+        )}
       </section>
 
       <section id="about" className="section about">
